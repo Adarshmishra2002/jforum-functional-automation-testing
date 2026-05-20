@@ -1,0 +1,1222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.12.3 on linux)" generated="2026-03-23T15:45:02.159578" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/home/adarsh/functional-testing/tests">
+<suite id="s1-s1" name="Create Topic" source="/home/adarsh/functional-testing/tests/create_topic.robot">
+<test id="s1-s1-t1" name="Create Topic Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:02.426339" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aacb071a0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.424241" elapsed="0.002194"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.426776" elapsed="0.006104"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.433204" elapsed="0.000657"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.434331" elapsed="0.001258"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.436119" elapsed="0.000476"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:02.440262" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:02.436836" elapsed="1.929860"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:04.367042" elapsed="0.026941"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:04.394524" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:04.394243" elapsed="0.903067"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:02.423085" elapsed="2.874846"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:05.300479" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:05.298906" elapsed="0.426930"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:05.728252" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:05.726905" elapsed="0.354310"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:06.083493" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:06.082220" elapsed="0.277906"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:06.361779" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:06.361032" elapsed="0.529369"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:09.892296" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:06.891042" elapsed="3.001447"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:09.893302" level="INFO">Clicking element 'xpath=//a[@id='privatemessages']'.</msg>
+<arg>xpath=//a[@id='privatemessages']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:09.892903" elapsed="0.503853"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:12.398137" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:10.397222" elapsed="2.001145"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//img[@alt='New Topic']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-23T15:45:12.398829" elapsed="0.040244"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:12.439832" level="INFO">Clicking element 'xpath=//img[@alt='New Topic']'.</msg>
+<arg>xpath=//img[@alt='New Topic']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:12.439443" elapsed="0.429563"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:14.870251" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:12.869409" elapsed="2.001007"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:14.871119" level="INFO">Typing text 'admin' into text field 'xpath=//input[@name='toUsername']'.</msg>
+<arg>xpath=//input[@name='toUsername']</arg>
+<arg>admin</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:14.870779" elapsed="0.137801"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:15.009577" level="INFO">Typing text 'Test Topic' into text field 'name=subject'.</msg>
+<arg>name=subject</arg>
+<arg>Test Topic</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:15.009065" elapsed="0.144288"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:15.154384" level="INFO">Typing text 'This is automated test post' into text field 'xpath=//textarea[@name='message']'.</msg>
+<arg>xpath=//textarea[@name='message']</arg>
+<arg>This is automated test post</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:15.153866" elapsed="0.151982"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:15.306501" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:15.306180" elapsed="0.243274"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:18.554862" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:15.550843" elapsed="3.004527"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.556437" elapsed="0.315224"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:02.422014" elapsed="16.450032"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:02.219720" elapsed="16.653003"/>
+</suite>
+<suite id="s1-s2" name="Duplicate Register" source="/home/adarsh/functional-testing/tests/duplicate_register.robot">
+<test id="s1-s2-t1" name="Duplicate User Register Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:18.884299" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aacb05bb0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.881850" elapsed="0.002650"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.884992" elapsed="0.000610"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.885862" elapsed="0.000647"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.886764" elapsed="0.001215"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.888188" elapsed="0.000447"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:18.889162" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:18.888865" elapsed="0.591538"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:19.480742" elapsed="0.019740"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:19.501058" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:19.500758" elapsed="0.916828"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:18.880998" elapsed="1.536892"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:20.418961" level="INFO">Clicking link 'Register'.</msg>
+<arg>Register</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:20.418406" elapsed="0.222368"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:22.642298" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:20.641253" elapsed="2.001252"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:22.643384" level="INFO">Clicking button 'I agree to these terms'.</msg>
+<arg>I agree to these terms</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:22.642979" elapsed="0.221022"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:24.865418" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:22.864500" elapsed="2.001233"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:24.866887" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:24.866259" elapsed="0.159950"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:25.027096" level="INFO">Typing text 'user123@test.com' into text field 'name=email'.</msg>
+<arg>name=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:25.026616" elapsed="0.151002"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:25.178694" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:25.178105" elapsed="0.143823"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:25.322993" level="INFO">Typing text 'test123456' into text field 'xpath=(//input[@type='password'])[2]'.</msg>
+<arg>xpath=(//input[@type='password'])[2]</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:25.322399" elapsed="0.138102"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:25.461498" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:25.461059" elapsed="1.104772"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:29.567294" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:26.566245" elapsed="3.001373"/>
+</kw>
+<kw name="Get Source" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:29.582646" level="INFO">${page} = &lt;html xmlns="http://www.w3.org/1999/xhtml" style="--colorOrange: #ffa34f; --colorDarkBlue: #01336b; --colorVeryLight: #fafafa; --colorQuiteLight: #f7f7f7; --colorLightGray: #dee3e7;"&gt;&lt;head&gt;
+	&lt;meta htt...</msg>
+<var>${page}</var>
+<doc>Returns the entire HTML source of the current page or frame.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.568397" elapsed="0.014479"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${page}</arg>
+<arg>already</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.583508" elapsed="0.002426"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.586858" elapsed="0.178468"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:18.878134" elapsed="10.887554"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:18.873463" elapsed="10.892709"/>
+</suite>
+<suite id="s1-s3" name="Health" source="/home/adarsh/functional-testing/tests/health.robot">
+<test id="s1-s3-t1" name="Open JForum Page" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:29.773417" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac97f380&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.772456" elapsed="0.001044"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.773775" elapsed="0.000821"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.775028" elapsed="0.000830"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.776231" elapsed="0.000507"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.776945" elapsed="0.000485"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:29.777990" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:29.777646" elapsed="0.574326"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:30.352232" elapsed="0.024556"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:30.377327" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:30.377056" elapsed="0.928104"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:29.771923" elapsed="1.533780"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:31.335316" level="INFO">${title} = My Forum - your board description</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-03-23T15:45:31.306559" elapsed="0.028982"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>Forum</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:45:31.336489" elapsed="0.002061"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:33.340837" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:31.339355" elapsed="2.001870"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.341990" elapsed="0.221894"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:29.771029" elapsed="3.793601"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:29.766882" elapsed="3.799169"/>
+</suite>
+<suite id="s1-s4" name="Invalid Login" source="/home/adarsh/functional-testing/tests/invalid_login.robot">
+<test id="s1-s4-t1" name="Invalid Login Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:33.591910" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aacb05d60&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.590467" elapsed="0.001601"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.592562" elapsed="0.001185"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.594166" elapsed="0.001034"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.595600" elapsed="0.001165"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.597181" elapsed="0.001006"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:33.603626" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:33.598629" elapsed="0.723790"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:34.322802" elapsed="0.023997"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:34.347388" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:34.347094" elapsed="0.793651"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:33.589574" elapsed="1.551495"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:35.142165" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:35.141492" elapsed="0.204502"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:35.347260" level="INFO">Typing text 'wronguser' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>wronguser</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:35.346662" elapsed="0.183971"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:35.531381" level="INFO">Typing text 'wrongpass' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>wrongpass</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:35.530990" elapsed="0.133524"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:35.665477" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:35.665012" elapsed="0.231967"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:37.898368" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:35.897492" elapsed="2.001056"/>
+</kw>
+<kw name="Get Source" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:37.906506" level="INFO">${page} = &lt;html xmlns="http://www.w3.org/1999/xhtml" style="--colorOrange: #ffa34f; --colorDarkBlue: #01336b; --colorVeryLight: #fafafa; --colorQuiteLight: #f7f7f7; --colorLightGray: #dee3e7;"&gt;&lt;head&gt;
+	&lt;meta htt...</msg>
+<var>${page}</var>
+<doc>Returns the entire HTML source of the current page or frame.</doc>
+<status status="PASS" start="2026-03-23T15:45:37.898946" elapsed="0.007642"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${page}</arg>
+<arg>Invalid</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:45:37.906985" elapsed="0.000802"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:37.908504" elapsed="0.121737"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:33.588223" elapsed="4.442431"/>
+</test>
+<test id="s1-s4-t2" name="Empty Topic Test" line="17">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:38.040594" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac954170&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.038890" elapsed="0.001932"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.041243" elapsed="0.001194"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.042747" elapsed="0.000511"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.043468" elapsed="0.000537"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.044237" elapsed="0.000646"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:38.045633" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.045190" elapsed="0.609298"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.654805" elapsed="0.021509"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:38.676891" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:38.676577" elapsed="1.977993"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:38.032171" elapsed="2.622723"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:40.655904" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:40.655329" elapsed="0.218904"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:40.875430" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:40.874732" elapsed="0.191051"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:41.066746" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:41.066275" elapsed="0.144064"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:41.211161" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:41.210753" elapsed="0.194579"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:43.406844" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:41.405898" elapsed="2.001321"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:43.408919" level="INFO">Clicking element 'xpath=//a[@id='privatemessages']'.</msg>
+<arg>xpath=//a[@id='privatemessages']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:43.408074" elapsed="0.232391"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:43.641170" level="INFO">Clicking element 'xpath=//img[@alt='New Topic']'.</msg>
+<arg>xpath=//img[@alt='New Topic']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:43.640839" elapsed="0.347779"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:43.990482" level="INFO">Typing text 'Test message' into text field 'xpath=//textarea[@name='message']'.</msg>
+<arg>xpath=//textarea[@name='message']</arg>
+<arg>Test message</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:43.989439" elapsed="0.279922"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:44.271618" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:44.270638" elapsed="0.309017"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:46.581750" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:44.580394" elapsed="2.001717"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:46.583409" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2026-03-23T15:45:46.582855" elapsed="0.047312"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:47.632651" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:46.631023" elapsed="1.001950"/>
+</kw>
+<kw name="Get Source" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:47.655626" level="INFO">${page} = &lt;html xmlns="http://www.w3.org/1999/xhtml" style="--colorOrange: #ffa34f; --colorDarkBlue: #01336b; --colorVeryLight: #fafafa; --colorQuiteLight: #f7f7f7; --colorLightGray: #dee3e7;"&gt;&lt;head&gt;
+	&lt;meta htt...</msg>
+<var>${page}</var>
+<doc>Returns the entire HTML source of the current page or frame.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.633559" elapsed="0.022331"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${page}</arg>
+<arg>subject</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.656740" elapsed="0.001674"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.659166" elapsed="0.204495"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:38.031286" elapsed="9.832995"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:33.567906" elapsed="14.297543"/>
+</suite>
+<suite id="s1-s5" name="Login" source="/home/adarsh/functional-testing/tests/login.robot">
+<test id="s1-s5-t1" name="Login Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:47.889470" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac9a3ce0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.887950" elapsed="0.001661"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.890210" elapsed="0.001352"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.892154" elapsed="0.001428"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.894172" elapsed="0.001364"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.896149" elapsed="0.001354"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:47.898617" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:47.898076" elapsed="0.621092"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:48.519455" elapsed="0.027258"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:48.547284" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:48.546992" elapsed="1.257583"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:47.887074" elapsed="1.918094"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:49.815473" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:49.806060" elapsed="0.251512"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:50.058751" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:50.058096" elapsed="0.170628"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:50.229794" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:50.229207" elapsed="0.153328"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:50.383181" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:50.382884" elapsed="0.177963"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:45:53.562278" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:50.561344" elapsed="3.001175"/>
+</kw>
+<kw name="Get Source" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:53.573157" level="INFO">${page} = &lt;html xmlns="http://www.w3.org/1999/xhtml" style="--colorOrange: #ffa34f; --colorDarkBlue: #01336b; --colorVeryLight: #fafafa; --colorQuiteLight: #f7f7f7; --colorLightGray: #dee3e7;"&gt;&lt;head&gt;
+	&lt;meta htt...</msg>
+<var>${page}</var>
+<doc>Returns the entire HTML source of the current page or frame.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.563009" elapsed="0.010525"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${page}</arg>
+<arg>Logout</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.574530" elapsed="0.001527"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.576531" elapsed="0.136500"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:47.885717" elapsed="5.827762"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:47.867494" elapsed="5.846590"/>
+</suite>
+<suite id="s1-s6" name="Logout" source="/home/adarsh/functional-testing/tests/logout.robot">
+<test id="s1-s6-t1" name="Logout Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:53.727403" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac9a1b20&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.726714" elapsed="0.000757"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.727718" elapsed="0.000585"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.728528" elapsed="0.000619"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.729425" elapsed="0.000720"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.730658" elapsed="0.000951"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:53.732435" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:53.731966" elapsed="0.556894"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:54.289148" elapsed="0.021557"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:54.311298" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:54.310985" elapsed="0.863955"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:53.726242" elapsed="1.448893"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>2s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-03-23T15:45:55.175464" elapsed="0.002117"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:55.178384" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:55.178014" elapsed="0.272714"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:55.452767" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:55.451595" elapsed="0.279052"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:55.731506" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:55.731086" elapsed="0.251193"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:55.983637" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:55.982934" elapsed="0.338516"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//a[@id='logout']</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-23T15:45:56.322308" elapsed="0.162898"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:56.486205" level="INFO">Clicking element 'xpath=//a[@id='logout']'.</msg>
+<arg>xpath=//a[@id='logout']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:56.485718" elapsed="0.345791"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Login</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-23T15:45:56.832213" elapsed="0.048136"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:45:56.881363" elapsed="0.183812"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:53.725567" elapsed="3.339945"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:53.714915" elapsed="3.351133"/>
+</suite>
+<suite id="s1-s7" name="Register" source="/home/adarsh/functional-testing/tests/register.robot">
+<test id="s1-s7-t1" name="Register Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:45:57.078774" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac9a14c0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.077950" elapsed="0.000901"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.079084" elapsed="0.000534"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.080387" elapsed="0.001045"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.081707" elapsed="0.000566"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.082581" elapsed="0.000850"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:57.084009" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.083697" elapsed="0.498991"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.582953" elapsed="0.025584"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:57.609101" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:45:57.608827" elapsed="0.623055"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:57.077532" elapsed="1.154908"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:45:58.235470" level="INFO">Clicking link 'Register'.</msg>
+<arg>Register</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:45:58.233354" elapsed="0.420712"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:00.656802" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:45:58.655079" elapsed="2.002014"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:00.658469" level="INFO">Clicking button 'I agree to these terms'.</msg>
+<arg>I agree to these terms</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:00.657696" elapsed="0.304414"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:02.963418" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:00.962545" elapsed="2.001116"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:02.964863" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:02.964150" elapsed="0.168247"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:03.133229" level="INFO">Typing text 'user123@test.com' into text field 'name=email'.</msg>
+<arg>name=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:03.132740" elapsed="0.143177"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:03.276618" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:03.276235" elapsed="0.147083"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:03.424424" level="INFO">Typing text 'test123456' into text field 'xpath=(//input[@type='password'])[2]'.</msg>
+<arg>xpath=(//input[@type='password'])[2]</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:03.423834" elapsed="0.138788"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:03.563522" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:03.563074" elapsed="0.964012"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:07.528207" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:04.527481" elapsed="3.000892"/>
+</kw>
+<kw name="Get Source" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:07.535617" level="INFO">${page} = &lt;html xmlns="http://www.w3.org/1999/xhtml" style="--colorOrange: #ffa34f; --colorDarkBlue: #01336b; --colorVeryLight: #fafafa; --colorQuiteLight: #f7f7f7; --colorLightGray: #dee3e7;"&gt;&lt;head&gt;
+	&lt;meta htt...</msg>
+<var>${page}</var>
+<doc>Returns the entire HTML source of the current page or frame.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.528721" elapsed="0.007050"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${page}</arg>
+<arg>user</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.536121" elapsed="0.000736"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.537450" elapsed="0.119597"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:45:57.076933" elapsed="10.580430"/>
+</test>
+<status status="PASS" start="2026-03-23T15:45:57.066834" elapsed="10.591018"/>
+</suite>
+<suite id="s1-s8" name="Reply" source="/home/adarsh/functional-testing/tests/reply.robot">
+<test id="s1-s8-t1" name="Reply Test" line="6">
+<kw name="Open JForum Browser" owner="common">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-03-23T15:46:07.672958" level="INFO">${options} = &lt;selenium.webdriver.chrome.options.Options object at 0x7c7aac9a29f0&gt;</msg>
+<var>${options}</var>
+<arg>sys.modules['selenium.webdriver'].ChromeOptions()</arg>
+<arg>sys</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.672030" elapsed="0.001052"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--headless</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.673843" elapsed="0.000746"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--no-sandbox</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.674873" elapsed="0.000498"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-dev-shm-usage</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.675568" elapsed="0.000478"/>
+</kw>
+<kw name="Call Method" owner="BuiltIn">
+<arg>${options}</arg>
+<arg>add_argument</arg>
+<arg>--disable-gpu</arg>
+<doc>Calls the named method of the given object with the provided arguments.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.676233" elapsed="0.000457"/>
+</kw>
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:07.677218" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<arg>options=${options}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-23T15:46:07.676923" elapsed="0.528513"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-03-23T15:46:08.205719" elapsed="0.020803"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:08.227131" level="INFO">Opening url 'http://localhost:8080/jforum-2.8.3'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-23T15:46:08.226837" elapsed="0.831050"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:46:07.671391" elapsed="1.386817"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:09.059418" level="INFO">Clicking link 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:09.058804" elapsed="0.295258"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:09.356435" level="INFO">Typing text 'user123' into text field 'name=username'.</msg>
+<arg>name=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:09.355047" elapsed="0.312735"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:09.669660" level="INFO">Typing text 'test123456' into text field 'name=password'.</msg>
+<arg>name=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:09.668568" elapsed="0.282335"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:09.952259" level="INFO">Clicking button 'Login'.</msg>
+<arg>Login</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:09.951569" elapsed="0.334203"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:13.288443" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:10.286804" elapsed="3.001856"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:13.289783" level="INFO">Clicking element 'xpath=//a[@id='privatemessages']'.</msg>
+<arg>xpath=//a[@id='privatemessages']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:13.289186" elapsed="0.326309"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:15.616786" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:13.615930" elapsed="2.001108"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:15.618084" level="INFO">Clicking link 'Test Topic'.</msg>
+<arg>Test Topic</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:15.617524" elapsed="0.323407"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:17.942861" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:15.941942" elapsed="2.001097"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:17.943695" level="INFO">Clicking element 'xpath=//a[@class='icon_reply']'.</msg>
+<arg>xpath=//a[@class='icon_reply']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:17.943365" elapsed="0.433769"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:20.378696" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:18.377628" elapsed="2.001308"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//textarea[@name='message']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-23T15:46:20.379335" elapsed="0.047743"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:20.427837" level="INFO">Typing text 'This is automated reply' into text field 'xpath=//textarea[@name='message']'.</msg>
+<arg>xpath=//textarea[@name='message']</arg>
+<arg>This is automated reply</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:20.427416" elapsed="0.144033"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-23T15:46:20.572289" level="INFO">Clicking button 'Submit'.</msg>
+<arg>Submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-23T15:46:20.571905" elapsed="0.160814"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-23T15:46:23.734352" level="INFO">Slept 3 seconds.</msg>
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-23T15:46:20.733229" elapsed="3.001294"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-23T15:46:23.734914" elapsed="0.208218"/>
+</kw>
+<status status="PASS" start="2026-03-23T15:46:07.670805" elapsed="16.272720"/>
+</test>
+<status status="PASS" start="2026-03-23T15:46:07.658539" elapsed="16.285547"/>
+</suite>
+<status status="PASS" start="2026-03-23T15:45:02.161379" elapsed="81.783698"/>
+</suite>
+<statistics>
+<total>
+<stat pass="9" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="9" fail="0" skip="0">Tests</stat>
+<stat name="Create Topic" id="s1-s1" pass="1" fail="0" skip="0">Tests.Create Topic</stat>
+<stat name="Duplicate Register" id="s1-s2" pass="1" fail="0" skip="0">Tests.Duplicate Register</stat>
+<stat name="Health" id="s1-s3" pass="1" fail="0" skip="0">Tests.Health</stat>
+<stat name="Invalid Login" id="s1-s4" pass="2" fail="0" skip="0">Tests.Invalid Login</stat>
+<stat name="Login" id="s1-s5" pass="1" fail="0" skip="0">Tests.Login</stat>
+<stat name="Logout" id="s1-s6" pass="1" fail="0" skip="0">Tests.Logout</stat>
+<stat name="Register" id="s1-s7" pass="1" fail="0" skip="0">Tests.Register</stat>
+<stat name="Reply" id="s1-s8" pass="1" fail="0" skip="0">Tests.Reply</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

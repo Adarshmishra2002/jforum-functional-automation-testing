@@ -1,0 +1,39 @@
+*** Settings ***
+Library    SeleniumLibrary
+Library    Process
+Library    OperatingSystem
+Resource   ../resources/common.robot
+
+*** Test Cases ***
+Register Test
+    Open JForum Browser
+    Click Link    Register
+    Sleep    2
+    Click Button    I agree to these terms
+    Sleep    2
+
+    Input Text    name=username    ${USERNAME}
+    Input Text    name=email       ${EMAIL}
+    Input Text    name=password    ${PASSWORD}
+    Input Text    xpath=(//input[@type='password'])[2]    ${PASSWORD}
+
+    # CAPTCHA solve karo
+    ${captcha_text}=    Solve Captcha
+    Input Text    xpath=//input[@name='captchaText' or @name='captcha' or contains(@id,'captcha') and @type='text']    ${captcha_text}
+
+    Click Button    Submit
+    Sleep    3
+    ${page}=    Get Source
+    Should Contain    ${page}    user
+    Close Browser
+
+*** Keywords ***
+Solve Captcha
+    Capture Element Screenshot    id=captcha_img    /tmp/captcha.png
+
+    ${result}=    Run Process    python3    solve_captcha.py    /tmp/captcha.png    stdout=RETURN
+
+    ${captcha_text}=    Set Variable    ${result.stdout.strip()}
+    Log    CAPTCHA solved: ${captcha_text}
+
+    RETURN    ${captcha_text}

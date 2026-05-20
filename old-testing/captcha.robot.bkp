@@ -1,0 +1,65 @@
+*** Settings ***
+Library    SeleniumLibrary
+Library    Process
+Library    OperatingSystem
+Resource   ../resources/common.robot
+
+*** Test Cases ***
+Register With Correct Validation
+    Open JForum Browser
+    Click Link    Register
+    Sleep    2
+    Click Button    I agree to these terms
+    Sleep    2
+
+    Input Text    name=username    testuser1
+    Input Text    name=email       test1@mail.com
+    Input Text    name=password    ${PASSWORD}
+    Input Text    xpath=(//input[@type='password'])[2]    ${PASSWORD}
+
+    ${success}=    Set Variable    False
+    ${i}=          Set Variable    1
+
+    WHILE    ${success} == False
+        Log    ===== Attempt ${i} =====
+
+        ${captcha_text}=    Solve Captcha
+        Log    CAPTCHA: ${captcha_text}
+
+        Wait Until Element Is Visible    name=captchaResponse    10s
+        Clear Element Text    name=captchaResponse
+        Input Text            name=captchaResponse    ${captcha_text}
+
+        Click Button    Submit
+        Sleep    2
+
+        # ✅ CORRECT VALIDATION (URL based)
+        ${status}=    Run Keyword And Return Status    Location Should Contain    login
+
+        IF    ${status}
+            Log    ✅ SUCCESS - Registration done
+            ${success}=    Set Variable    True
+        ELSE
+            Log    ❌ Wrong captcha → retry
+
+            Click Link    Generate a new one
+            Sleep    1
+
+            ${i}=    Evaluate    ${i} + 1
+        END
+    END
+
+    Close Browser
+
+
+*** Keywords ***
+Solve Captcha
+    Capture Element Screenshot    id=captcha_img    /tmp/captcha.png
+
+    ${result}=    Run Process    python3    solve_captcha.py    /tmp/captcha.png    stdout=RETURN
+
+    ${captcha_text}=    Set Variable    ${result.stdout.strip()}
+
+    Log    CAPTCHA solved: ${captcha_text}
+
+    RETURN    ${captcha_text}

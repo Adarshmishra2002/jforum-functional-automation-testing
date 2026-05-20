@@ -1,0 +1,39 @@
+*** Settings ***
+Library    SeleniumLibrary
+Library    Process
+Library    OperatingSystem
+Resource   ../resources/common.robot
+
+*** Test Cases ***
+Register Test
+    Open JForum Browser
+    Click Link    Register
+    Sleep    2
+    Click Button    I agree to these terms
+    Sleep    2
+
+    Input Text    name=username    ${USERNAME}
+    Input Text    name=email       ${EMAIL}
+    Input Text    name=password    ${PASSWORD}
+    Input Text    xpath=(//input[@type='password'])[2]    ${PASSWORD}
+
+    ${captcha_text}=    Solve Captcha
+    Log    CAPTCHA read as: ${captcha_text}
+    Input Text    name=captchaResponse    ${captcha_text}
+
+    Click Button    Submit
+    Sleep    3
+
+    Wait Until Page Contains    Registration Complete    10s
+    Page Should Contain    Congratulations
+    Close Browser
+
+*** Keywords ***
+Solve Captcha
+    Capture Element Screenshot    id=captcha_img    /tmp/captcha_raw.png
+    ${result}=    Run Process
+    ...    python3    /home/adarsh/functional-testing/solve_captcha.py    /tmp/captcha_raw.png
+    ...    stdout=RETURN    stderr=RETURN
+    ${captcha_text}=    Set Variable    ${result.stdout.strip()}
+    Log    OCR Result: ${captcha_text}
+    RETURN    ${captcha_text}

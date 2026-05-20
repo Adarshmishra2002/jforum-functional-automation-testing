@@ -1,0 +1,17 @@
+*** Settings ***
+Library    SeleniumLibrary
+Resource   ../resources/common.robot
+
+*** Test Cases ***
+Logout Test
+    Open JForum Browser
+    Set Selenium Implicit Wait    2s
+    Click Link    Login
+    Input Text    name=username    ${USERNAME}
+    Input Text    name=password    ${PASSWORD}
+    Click Button    Login
+    Wait Until Element Is Visible    xpath=//a[@id='logout']    5s
+    Click Element    xpath=//a[@id='logout']
+    Wait Until Page Contains    Login    5s
+    Close Browser
+		
